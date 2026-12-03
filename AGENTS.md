@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Demo data lives in browser localStorage via src/lib/store.ts (useSyncExternalStore, empty server snapshot); the user asked for local demo storage, not a backend.
+- Attendance percentage = present / marked days; logic in store.ts, tested in src/test/store.test.ts.
